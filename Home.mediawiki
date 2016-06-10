@@ -1,5 +1,5 @@
 <img src='http://www.funtoo.org/images/9/94/Gentoo-ecosystem-14.11.png'>
-<span style='align: center;'>
+<span style='text-align: center;'>
 Gentoo
 </span>
 </img>
