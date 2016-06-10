@@ -1,5 +1,8 @@
+<!DOCTYPE html>
+<html lang='ru'>
 <img src='http://www.funtoo.org/images/9/94/Gentoo-ecosystem-14.11.png'>
 <span style='text-align: center;'>
-Gentoo
+The Gentoo Ecosystem
 </span>
 </img>
+</html>
