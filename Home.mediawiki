@@ -1,1 +1,1 @@
-<img src='http://www.funtoo.org/images/9/94/Gentoo-ecosystem-14.11.png'>Gentoo</img>
+<img src='http://www.funtoo.org/images/9/94/Gentoo-ecosystem-14.11.png'><span style='align: center;'>Gentoo</img>
