@@ -1,0 +1,68 @@
+<dl>
+<dt>Что такое Gentoo GNU/Linux?</dt>
+<dd>
+Gentoo это элитный source-based GNU/Linux дистрибутив, элитный потому как остальные source-based слишком неудобны и не автоматизированы, хотя есть Funtoo - почти то же самое, что Gentoo.
+</dd>
+<dt>В чем преимущество Gentoo GNU/Linux?</dt>
+<dd>
+Gentoo GNU/Linux предоставляет полную свободу выбора всего и вся, вы сами решаете как будет работать ваш дистрибутив, именно поэтому Gentoo GNU/Linux имеет абсолютное превосходство над любыми ОС в любом спектре задач.
+Gentoo GNU/Linux это не просто конструктор как Arch и минимальный Debian, здесь возможности гораздо шире, ведь есть доступ к более низкому уровню благодаря глобальным и локальным USE-флагам.
+В Gentoo ты никогда не платишь за то, что не используешь.
+С помощью Gentoo вы гораздо быстрее вникните в суть GNU/Linux.
+</dd>
+<dt>Долго ли компилируются пакеты?<dt>
+<dd>
+Нет, особенно на современном железе. Например сборка на Intel Core i3 4330:
+<ul>
+<li>Linux Kernel - 3 минуты и 23 секунды</li>
+<li>xorg-server - 3 минуты 40 секунд</li>
+<li>Chromium - 2 часа 52 минуты</li>
+<li>Firefox - 32 минуты</li>
+<li>Bash - 51 секунда</li>
+<li>Weston - 32 секунды</li>
+</ul>
+<dt>Правда что Gentoo потребляет меньше RAM?</dt>
+<dd>
+Да, особенно если собрирать с флагами CFLAGS="-Os" USE="-static -static-libs" и использовать wayland.
+</dd>
+<dt>Какой будет прирост производительности относительно других ОС?</dt>
+<dd>
+Зависит от приложения, прирост в 2-4 раза относительно Шиндовса вполне реально получить.
+Разница с Арчем не такая внушительная: https://github.com/DmitriyHetman/gentoo/blob/master/install_guide/ru/hardinfo
+</dd>
+<dt>А если я не хочу все компилировать?</dt>
+<dd>Установи pacman, здесь он тоже есть.</dd>
+<dt>Какие еще есть Gentoo-based  дистрибутивы?</dt>
+<dd>
+http://distrowatch.com/search.php?basedon=Gentoo
+https://wiki.gentoo.org/wiki/Distributions_based_on_Gentoo
+<img src='http://www.funtoo.org/images/9/94/Gentoo-ecosystem-14.11.png'>
+The Gentoo Ecosystem
+</img>
+</dd>
+<dt>Как быстро перекатится прямо с шиндоуса?</dt>
+<dd>
+Прочитай Linux Sea (Ссылка в конце гайда, там вообще много полезных ссылок) и Gentoo Handbook, гайдик, и проблем с установкой и использованием не будет.
+</dd>
+<dl>
+<ol>
+<h2>Краткий список преимуществ Gentoo GNU/Linux над остальными дистрибутивами:</h2>
+<li> Rolling release </li>
+<li> Source-based </li>
+<li> Множество оверлеев </li>
+<li> Wayland-ready </li>
+<li> Гибкость </li>
+<li> Производительность </li>
+<li> Экономия ресурсов </li>
+<li> Безопасность </li>
+<li> Стабильность </li>
+</ol>
+
+Install Gentoo GNU/Linux Guide:
+https://github.com/DmitriyHetman/gentoo/blob/master/install_guide/ru/install-gentoo
+<style>
+dl dd
+{
+margin-left: 2em;
+}
+</style>
