@@ -1,8 +1,7 @@
-<article>
 <h3>Установка:</h3>
-Данный гайд предназначен для того чтобы оптимизировать систему под современный 64-битный ПК, добиться максимальной скорости и помочь избежать распостраненных ошибок при установке.
-Это не замена официальной документации, ее все равно придется придерживаться, внося изменения на свой вкус. Это общие рекомендации, а не пошаговый гайд, читать это надо перед установкой по хендбуку.
-</article>
+<p>Данный гайд предназначен для того чтобы оптимизировать систему под современный 64-битный ПК, добиться максимальной скорости и помочь избежать распостраненных ошибок при установке.
+Это не замена официальной документации, ее все равно придется придерживаться, внося изменения на свой вкус. Это общие рекомендации, а не пошаговый гайд, читать это надо перед установкой по хендбуку или во время.
+</p>
 <ol>
 <li id='1'>
 <h6>Выбор Live CD</h6>
@@ -225,9 +224,18 @@ https://wiki.gentoo.org/wiki/Tmpfs
 11. Установка графической оболочки.
 Приведены ссылки по вейланду, с иксами проблем никаких не будет.
 Новичкам поясняю что xorg-server сильно устарел, содержит массу ненужных компонентов, поэтому команда x.org взялась за новый протокол, на который уже перешли основные дистрибутивы GNU/Linux.
-Под вейланд еще не все приложения заточены, поэтому некоторые будут работать через прослойку xwayland, если захотите, потери производительности меньше 10%.
+Под вейланд еще не все приложения заточены, поэтому некоторые будут работать через прослойку xwayland, если захотите, потери производительности в прослойке меньше 5%.
+
+Читаем маны:
+<code>
+man weston
+man weston.ini
+man xkeyboard-config
+</code>
+
 Создаем файлы:
 ~/.bash_profile
+<code>
 if [ -z "${XDG_RUNTIME_DIR}" ]
 then
 export XDG_RUNTIME_DIR="/tmp/${UID}-runtime-dir"
@@ -237,11 +245,11 @@ export XDG_RUNTIME_DIR="/tmp/${UID}-runtime-dir"
         chmod 0700 "${XDG_RUNTIME_DIR}"
         fi
 fi
+</code>
 
-man weston
-man weston.ini
 
 ~/.config/weston.ini
+<code>
 [core]
 modules=xwayland.so
 repaint-window=16
@@ -261,11 +269,10 @@ focus-animation=none
 [output]
 name=VGA1
 seat=default
-
-На иксах:
-setxkbmap -layout "us,ru"
-setxkbmap -option "grp:caps_toggle,grp_led:caps,compose:ralt"
-
+</code>
+<li>
+</ol>
+<ul>
 <h4>Полезные ссылки:</h4>
 <h6>Wayland:</h6>
 https://wayland.freedesktop.org/
@@ -289,7 +296,7 @@ https://www.phoronix.com/scan.php?page=news_item&px=MTU5NTU
 https://github.com/01org/ozone-wayland/blob/master/README.md
 https://docs.google.com/document/d/118Cmq_dedHOr4jfyVeE4jBhV7hXzhnaVCqegNMGano0/edit
 https://www.chromium.org/developers/design-documents/ozone
-
+<li>
 <h6>Гайды по установке.</h6>
 На русском:
 https://wiki.gentoo.org/wiki/Handbook:AMD64/Full/Installation/ru
@@ -307,16 +314,19 @@ https://wiki.installgentoo.com/index.php/Gentoo#Installation_method
 http://www.unixmen.com/a-beginners-guide-to-install-gentoo/
 http://www.wikihow.com/Install-Gentoo-Linux-from-Ubuntu
 http://www.tecmint.com/gentoo-linux-installation-guide/
-
+</li>
+<li>
 <h6>Для новичков в GNU/Linux:</h6>
 http://swift.siphos.be/linux_sea/
 http://nix-sa.blogspot.com/2011/09/linux-gentoo.html
-
+</li>
+<li>
 <h6>Работа с пакетами:</h6>
 https://wiki.gentoo.org/wiki/Gentoo_Cheat_Sheet
 https://wiki.gentoo.org/wiki/Portage#Usage
 http://pastebin.com/BgcPbjG9
-
+</li>
+<li>
 <h6>Шифрование и безопасность:</h6>
 https://wiki.gentoo.org/wiki/Dm-crypt
 https://wiki.installgentoo.com/index.php?title=Anonymizing_yourself&redirect=no
@@ -324,13 +334,15 @@ http://www.unshackledmind.net/2013/05/gentoo-full-disk-encryption/
 https://wiki.installgentoo.com/index.php/Encryption
 https://wiki.installgentoo.com/index.php/DNSCrypt
 http://nix-sa.blogspot.com/2012/03/truecrypt-gentoo-calculate-linux.html
-
+</li>
+<li>
 <h6>Использование видеопамяти для swap/vramfs:</h6>
 https://wiki.archlinux.org/index.php/swap_on_video_ram
 https://github.com/Overv/vramfs
 https://www.opennet.ru/opennews/art.shtml?num=41267
 http://www.gentoo-wiki.info/TIP_Use_memory_on_video_card_as_swap
-
+</li>
+<li>
 <h6>Ускорение ядра с помощью CUDA [deprecaded]:</h6>
 http://hackaday.com/2012/12/14/leveraging-the-gpu-to-accelerate-the-linux-kernel/
 http://www.phoronix.com/scan.php?page=news_item&px=OTQxMQ
@@ -339,15 +351,19 @@ https://github.com/wbsun/kgpu
 https://github.com/wbsun/kgpu/wiki/KGPU---Home
 https://www.flux.utah.edu/project/kgpu
 http://www.cs.utah.edu/~wbsun/
-
+</li>
+<li>
 <h6>Разширения для консоли:</h6>
 https://wiki.gentoo.org/wiki/Tmux
 https://wiki.gentoo.org/wiki/GPM
-
+equery uses ncurses - убедитесь что включили GPM, если хотите использовать мышь в TTY.
+</li>
+<li>
 <h6>Оптимизации:</h6>
 http://optimization.hardlinux.ru/
 https://wiki.gentoo.org/wiki/CFLAGS
-
+</li>
+<li>
 <h6>Использование OpenSWR вместо Mesa:</h6>
 <p>OpenSWR - самый быстрый софтварный рендер.</p>
 OpenSWR>Gallium3D>Mesa
@@ -355,9 +371,13 @@ http://openswr.org/
 https://github.com/OpenSWR
 https://lists.freedesktop.org/archives/mesa-dev/2015-October/097816.html
 https://www.phoronix.com/scan.php?page=news_item&px=Intel-OpenSWR-Mesa
-
+</li>
+<li>
 <h6>Инфраструктура Gentoo:<h6>
 https://infra-status.gentoo.org/#pk_campaign=err&pk_kwd=emptypage
-
+</li>
+<li>
 <h6>Скрипты для бекапа конфигов и вывода информации о железе:</h6>
 https://github.com/DmitriyHetman/gentoo/tree/master/Scripts
+</li>
+</ul>
