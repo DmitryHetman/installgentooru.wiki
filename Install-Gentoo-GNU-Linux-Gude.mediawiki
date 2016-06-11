@@ -301,7 +301,7 @@ https://www.chromium.org/developers/design-documents/ozone
 </li>
 <li>
 <h6>Гайды по установке.</h6>
-На русском:
+<p>На русском:</p>
 https://wiki.gentoo.org/wiki/Handbook:AMD64/Full/Installation/ru
 https://lisakov.com/blog/gentoo-for-goofy/
 http://www.unix-lab.org/posts/install-gentoo/
@@ -309,7 +309,7 @@ http://nix-sa.blogspot.com/2011/09/gentoo-1.html
 https://github.com/for2ch/Linux-F.A.Q/wiki/Install-Gentoo
 http://pastebin.com/U3Lg1pCp
 
-На английском:
+<p>На английском:</p>
 https://wiki.gentoo.org/wiki/Handbook:AMD64/Full/Installation
 http://xed.ch/h/gentoo
 http://swift.siphos.be/linux_sea/installgentoo.html
